@@ -1,0 +1,23 @@
+[
+    {
+        "product_id": "P101",
+        "name": "LAPTOP",
+        "price": 50000.0,
+        "quantity": 8,
+        "product_type": "standard"
+    },
+    {
+        "product_id": "P102",
+        "name": "KEYBOARD",
+        "price": 1000.0,
+        "quantity": 8,
+        "product_type": "physical"
+    },
+    {
+        "product_id": "P103",
+        "name": "PYTHON COURSE",
+        "price": 2000.0,
+        "quantity": 15,
+        "product_type": "digital"
+    }
+]
